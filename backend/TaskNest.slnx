@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TaskNest.API/TaskNest.API.csproj" />
+  <Project Path="TaskNest.Tests/TaskNest.Tests.csproj" />
+</Solution>
